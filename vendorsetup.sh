@@ -44,8 +44,8 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
    export FOX_DELETE_AROMAFM=1
 
     # Version & Variant
-    export FOX_MAINTAINER_PATCH_VERSION="2"
-    export FOX_VARIANT="A14"
+    export FOX_MAINTAINER_PATCH_VERSION=2
+    export FOX_VARIANT=A14
     
     # Binaries & Tools
     export FOX_ASH_IS_BASH=1

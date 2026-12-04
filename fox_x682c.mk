@@ -27,7 +27,7 @@ OF_SPLASH_MAX_SIZE := "130"
 OF_ADVANCED_SECURITY := 1
 
 # Maintainer
-OF_MAINTAINER := "Lynx"
+OF_MAINTAINER := Lynx
 
 # OrangeFox GUI settings
 OF_SCREEN_H := 1640
