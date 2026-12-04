@@ -124,7 +124,7 @@ TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
 		$(TARGET_OUT_SHARED_LIBRARIES)/libashmemd_client.so
 
 # TWRP Configuration
-TW_THEME := "portrait_hdpi"
+TW_THEME := portrait_hdpi
 TW_EXCLUDE_TZDATA := true
 TW_EXCLUDE_LPDUMP := true
 TW_SCREEN_BLANK_ON_BOOT := true
