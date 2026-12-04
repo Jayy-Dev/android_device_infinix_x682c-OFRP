@@ -17,4 +17,6 @@
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/twrp_x682c.mk
 
-COMMON_LUNCH_CHOICES := twrp_x682c-eng
+COMMON_LUNCH_CHOICES := \
+    twrp_x682c-eng \
+    twrp_x682c-userdebug
