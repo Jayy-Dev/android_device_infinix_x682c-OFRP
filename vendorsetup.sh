@@ -42,17 +42,19 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
    export OF_DEFAULT_KEYMASTER_VERSION=4.0
    export FOX_RECOVERY_INSTALL_PARTITION="/dev/block/platform/bootdevice/by-name/recovery"
    export FOX_DELETE_AROMAFM=1
+   
+   export TARGET_DEVICE_ALT="InfinixX682C,Infinix-X682C"
 
     # Version & Variant
     export FOX_MAINTAINER_PATCH_VERSION=2
     export FOX_VARIANT=A14
+	export FOX_BUILD_TYPE=Unoffcial
     
     # Binaries & Tools
-    export FOX_ASH_IS_BASH=1
     export FOX_USE_NANO_EDITION=1
-    export FOX_USE_TAR_BINARY=1
-    export FOX_USE_SED_BINARY=1
-    export FOX_USE_XZ_UTILS=1
+    export FOX_REMOVE_AAPT=1
+    export FOX_REMOVE_ZIP_BINARY=1
+    export FOX_EXTREME_SIZE_REDUCTION=1
 
 	lunch twrp_$FDEVICE-eng
 	# let's see what are our build VARs
