@@ -126,16 +126,28 @@ PLATFORM_VERSION := 10.0.0
 
 # Additional Binaries & libraries
 TARGET_RECOVERY_DEVICE_MODULES += \
-		libkeymaster4 \
-		libpuresoftkeymasterdevice \
-		ashmemd_aidl_interface-cpp \
-		libashmemd_client
+    libkeymaster4 \
+    libpuresoftkeymasterdevice \
+    libkeymaster_messages \
+    libkeymaster_portable \
+    libkeymaster4support \
+    android.hardware.keymaster@3.0 \
+    android.hardware.keymaster@4.0 \
+    android.hardware.gatekeeper@1.0 \
+    ashmemd_aidl_interface-cpp \
+    libashmemd_client
 
 TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
-		$(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster4.so \
-		$(TARGET_OUT_SHARED_LIBRARIES)/libpuresoftkeymasterdevice.so \
-		$(TARGET_OUT_SHARED_LIBRARIES)/ashmemd_aidl_interface-cpp.so \
-		$(TARGET_OUT_SHARED_LIBRARIES)/libashmemd_client.so
+    $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster4.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libpuresoftkeymasterdevice.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster_messages.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster_portable.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster4support.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.keymaster@3.0.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.keymaster@4.0.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.gatekeeper@1.0.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/ashmemd_aidl_interface-cpp.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libashmemd_client.so
 
 # Properties
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
