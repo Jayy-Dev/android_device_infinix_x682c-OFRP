@@ -134,6 +134,9 @@ TARGET_RECOVERY_DEVICE_MODULES += \
     android.hardware.keymaster@3.0 \
     android.hardware.keymaster@4.0 \
     android.hardware.gatekeeper@1.0 \
+    libcppbor_external \
+    libcppcose_rkp \
+    libsoft_attestation_cert \
     ashmemd_aidl_interface-cpp \
     libashmemd_client
 
@@ -146,6 +149,9 @@ TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
     $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.keymaster@3.0.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.keymaster@4.0.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.gatekeeper@1.0.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libcppbor_external.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libcppcose_rkp.so \
+    $(TARGET_OUT_SHARED_LIBRARIES)/libsoft_attestation_cert.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/ashmemd_aidl_interface-cpp.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/libashmemd_client.so
 
