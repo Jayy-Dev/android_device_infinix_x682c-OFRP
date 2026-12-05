@@ -31,7 +31,7 @@ TARGET_SUPPORTS_64_BIT_APPS := true
 DEXPREOPT_GENERATE_APEX_IMAGE := true
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := x682b,x682c,X682B,X682C
+TARGET_OTA_ASSERT_DEVICE := X682C
 
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := CY-X682C-H694-C
@@ -128,7 +128,6 @@ PLATFORM_VERSION := 10.0.0
 TARGET_RECOVERY_DEVICE_MODULES += \
     libkeymaster4 \
     libpuresoftkeymasterdevice \
-    libkeymaster_messages \
     libkeymaster_portable \
     libkeymaster4support \
     android.hardware.keymaster@3.0 \
@@ -143,7 +142,6 @@ TARGET_RECOVERY_DEVICE_MODULES += \
 TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
     $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster4.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/libpuresoftkeymasterdevice.so \
-    $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster_messages.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster_portable.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/libkeymaster4support.so \
     $(TARGET_OUT_SHARED_LIBRARIES)/android.hardware.keymaster@3.0.so \
@@ -159,8 +157,8 @@ TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += \
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 
 # Crypto
-# TW_INCLUDE_CRYPTO := true
-# TW_INCLUDE_CRYPTO_FBE := true
+TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_CRYPTO_FBE := true
 TW_USE_FSCRYPT_POLICY := 1
 
 # Display

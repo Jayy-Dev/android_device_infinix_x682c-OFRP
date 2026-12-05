@@ -42,8 +42,8 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
   export OF_DEFAULT_KEYMASTER_VERSION=4.0
 
   # Version & Variant
-  export FOX_MAINTAINER_PATCH_VERSION="2"
-  export FOX_VARIANT="A13"
+  export FOX_MAINTAINER_PATCH_VERSION="5"
+  export FOX_VARIANT="OSS"
   export FOX_BUILD_TYPE="Unoffcial"
 
   # Codename
